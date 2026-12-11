@@ -1,0 +1,56 @@
+.two .box {
+    width:500px;
+}
+
+input, select, textarea {
+    width:100%;
+    margin:6px 0 16px;
+    padding:10px;
+    border:1px solid #c9a5b4;
+    border-radius:5px;
+    font-family:Arial, sans-serif;
+}
+
+button {
+    padding:12px 20px;
+    border:0;
+    border-radius:30px;
+    background:#a00043;
+    color:#fff;
+}
+
+
+@media (max-width: 600px) {
+    .two .box {
+        width: 100%;
+    }
+}
+.socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.socials a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+}
+
+.social-icon {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    display: block;
+    border-radius: 50%;
+    margin: 0;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}

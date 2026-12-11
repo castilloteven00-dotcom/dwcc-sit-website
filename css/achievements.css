@@ -1,0 +1,91 @@
+.box {
+    padding: 0;
+    overflow: hidden;
+}
+
+.box img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.box:hover,
+.box:focus,
+.box:focus-within {
+    color: #ff48c8;
+    transform: translateY(-10px);
+}
+
+.box h2,
+.box p ,.box h4 {
+    margin: 16px 20px;
+}
+
+.two .box {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+}
+
+.two .box p:last-child {
+    margin-top: auto;
+}
+
+.year {
+    color: #a00043;
+    font-weight: bold;
+}
+
+.details {
+    display: flex;
+    padding: 10px 2px;
+    color: #a00043;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: auto;
+    margin-bottom: 0;
+    align-self: flex-start;
+}
+
+.details:hover,
+.details:focus,
+.details:focus-within {
+    color: #55002f;
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .two .box {
+        width: 100%;
+    }
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.socials a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+}
+
+.social-icon {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    display: block;
+    border-radius: 50%;
+    margin: 0;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
